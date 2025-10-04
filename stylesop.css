@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    background-color: rgb(253, 253, 255);
+   
+}
+
+.cont_padre{
+
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    margin: 100px;
+    gap: 20px;
+
+}
+.info{
+    text-align: center;
+
+    
+}
+
+h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 50px;
+    color: rgba(246, 8, 8, 0.966);
+}
+.p1{
+    text-align: justify;
+    color: rgb(5, 5, 5);
+  
+}
+
+.platos{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.plato{
+    width: 230px;
+    height: 450px;
+    padding: 25px;
+    color: rgb(9, 9, 9);
+    background-color: rgba(238, 187, 3, 0.937);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    
+
+}
+.plato img{
+    width: 200px;
+    height: 200px;
+}
+.plato p{
+    background-color:  rgba(238, 187, 3, 0.937);
+}
+.plato a{
+    text-decoration: none;
+    padding: 10px 25px;
+    color: rgb(246, 246, 246);
+    background-color: rgb(226, 32, 14);
+    border-radius: 25px;
+}
